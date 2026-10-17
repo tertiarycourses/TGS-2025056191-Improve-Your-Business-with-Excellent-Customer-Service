@@ -1,13 +1,20 @@
-# WSQ — Improve Your Business with Excellent Customer Service
+# Improve Your Business with Excellent Customer Service
 
-**Course code:** TGS-2025056191 · **Version:** v2.0 · **Duration:** 1 day (8 hours)
-**Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+A one-day WSQ course on collecting and analysing customer feedback and turning it into practical service improvements, built around nine real-world Singapore case studies.
 
-Courseware for the WSQ course *Improve Your Business with Excellent Customer Service*, mapped to
-the Skills Framework TSC **Customer Service Innovation Management (EPW-CEX-3034-1.1)**.
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2025056191` |
+| Programme | WSQ — Skills Framework TSC Customer Service Innovation Management (`EPW-CEX-3034-1.1`) |
+| Duration | 1 day / 8 hours (including 1 hour of assessment) |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-improve-your-business-with-excellent-customer-service.html) |
+| Funding | Up to 70% course-fee funding for eligible learners and employers. Eligibility and terms apply; confirm current terms on the registration page. |
+| Current courseware | v2.0 |
+| LMS / TMS | [lms-tms.tertiaryinfotech.com](https://lms-tms.tertiaryinfotech.com/) |
 
-📎 [Course page](https://www.tertiarycourses.com.sg/wsq-improve-your-business-with-excellent-customer-service.html)
-· [LMS / TMS](https://lms-tms.tertiaryinfotech.com/)
+## About the course
+
+Learners explore what customers need and expect across in-person, phone, email and chat channels, practise service attitude and positive language, and then use customer and operational feedback to generate return business, recover difficult customers and decide when to escalate. Activities are case studies and role plays with a scenario, discussion questions, step-by-step procedure, trainer debrief and self-check.
 
 ---
 
@@ -28,7 +35,7 @@ the Skills Framework TSC **Customer Service Innovation Management (EPW-CEX-3034-
 
 ---
 
-## Course structure
+## Topics covered
 
 **LU1 — Customer's Needs and Feedback** (LO1 · K1, K2, A1, A2 · 4 h)
 
@@ -56,7 +63,7 @@ the Skills Framework TSC **Customer Service Innovation Management (EPW-CEX-3034-
 ```
 courseware/
 ├── courseware/          the deliverables
-│   ├── Improve Your Business with Excellent Customer Service-v2.0.pptx   110-slide deck (+ PDF)
+│   ├── Improve Your Business with Excellent Customer Service-v2.0.pptx   111-slide deck (+ PDF)
 │   ├── LP-Improve Your Business with Excellent Customer Service.docx     Lesson Plan, 9 pp (+ PDF)
 │   └── LG-Improve Your Business with Excellent Customer Service.docx     Learner Guide, 39 pp (+ PDF)
 ├── activities/          9 case-study activities — one folder each, containing
@@ -79,15 +86,15 @@ detailed **step-by-step**, a trainer **debrief** and a **self-check** standard.
 
 | # | Activity | Topic | Format | Min | Checklist |
 |---|---|---|---|---|---|
-| 1 | Mapping the Service Chain at a Singapore Bank Branch | 1 | Case Study + Peer Sharing | 20 | — |
-| 2 | Attitude and Positive Language at a Changi Airport Service Counter | 2 | Role Play + Peer Sharing | 15 | ✅ |
-| 3 | Diagnosing Customer Needs at a Growing SME — TechNova Account Review | 3 | Case Study + Role Play | 20 | ✅ |
-| 4 | The Walk-In Interruption — Retail Service Counter, Bugis | 4 | Role Play | 15 | ✅ |
-| 5 | The Angry Delivery Call — Logistics Hotline | 5 | Role Play | 15 | ✅ |
-| 6 | Rewriting the Refund Email — E-Commerce Support Inbox | 6 | Case Study + Practical Writing | 15 | — |
-| 7 | Closing the Loop — F&B Chain Losing Repeat Customers | 7 | Case Study + Group Presentation | 20 | — |
-| 8 | Service Recovery Under Pressure — The Wedding Catering Failure | 8 | Role Play + Case Study | 15 | ✅ |
-| 9 | Drawing the Line — Escalation and Abuse at a Service Counter | 9 | Role Play + Decision Exercise | 15 | ✅ |
+| 1 | [Mapping the Service Chain at a Singapore Bank Branch](activities/activity-01-mapping-the-service-chain-at-a-singapore-bank-branch/) | 1 | Case Study + Peer Sharing | 20 | — |
+| 2 | [Attitude and Positive Language at a Changi Airport Service Counter](activities/activity-02-attitude-and-positive-language-at-a-changi-airport-service-c/) | 2 | Role Play + Peer Sharing | 15 | ✅ |
+| 3 | [Diagnosing Customer Needs at a Growing SME — TechNova Account Review](activities/activity-03-diagnosing-customer-needs-at-a-growing-sme-technova-account-/) | 3 | Case Study + Role Play | 20 | ✅ |
+| 4 | [The Walk-In Interruption — Retail Service Counter, Bugis](activities/activity-04-the-walk-in-interruption-retail-service-counter-bugis/) | 4 | Role Play | 15 | ✅ |
+| 5 | [The Angry Delivery Call — Logistics Hotline](activities/activity-05-the-angry-delivery-call-logistics-hotline/) | 5 | Role Play | 15 | ✅ |
+| 6 | [Rewriting the Refund Email — E-Commerce Support Inbox](activities/activity-06-rewriting-the-refund-email-e-commerce-support-inbox/) | 6 | Case Study + Practical Writing | 15 | — |
+| 7 | [Closing the Loop — F&B Chain Losing Repeat Customers](activities/activity-07-closing-the-loop-f-b-chain-losing-repeat-customers/) | 7 | Case Study + Group Presentation | 20 | — |
+| 8 | [Service Recovery Under Pressure — The Wedding Catering Failure](activities/activity-08-service-recovery-under-pressure-the-wedding-catering-failure/) | 8 | Role Play + Case Study | 15 | ✅ |
+| 9 | [Drawing the Line — Escalation and Abuse at a Service Counter](activities/activity-09-drawing-the-line-escalation-and-abuse-at-a-service-counter/) | 9 | Role Play + Decision Exercise | 15 | ✅ |
 
 Every folder also carries a **reflection worksheet** (used after the debrief, to transfer the
 activity to the learner's own workplace). The six role-play activities additionally carry a
@@ -161,6 +168,14 @@ practice: [Zendesk](https://www.zendesk.com/sg/blog/important-customer-service-s
 [Global Response](https://www.globalresponse.com/blog/customer-service-skills/).
 
 ---
+
+## Distribution boundary
+
+This public repository contains learner-facing courseware (slides, Lesson Plan, Learner Guide and activity handouts) and the build pipeline. The `assessment/` folder (question papers and answer keys) and `reference/` source material are trainer-only and are never published here.
+
+## Provider
+
+Developed and delivered by **Tertiary Infotech Academy Pte Ltd** (UEN 201200696W).
 
 © 2026 Tertiary Infotech Academy Pte Ltd (UEN 201200696W). All rights reserved.
 enquiry@tertiaryinfotech.com · +65 6100 0613 · [www.tertiarycourses.com.sg](https://www.tertiarycourses.com.sg)
